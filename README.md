@@ -11,7 +11,7 @@ Steam で販売されている版に対応しています。
 
 | 作品 | 状態 | ダウンロード |
 |---|---|---|
-| リターン・トゥ・クロンドール（Return to Krondor） | 公開中 | [ReturnToKrondor_JP.zip](https://github.com/higesho/returntokrondor-ja/releases/tag/returntokrondor-v1.0) |
+| リターン・トゥ・クロンドール（Return to Krondor） | 公開中 | [ReturnToKrondor_JP.zip](https://github.com/higesho/returntokrondor-ja/releases/tag/returntokrondor-v1.0.1) |
 
 入れ方と外し方は、サイトをご覧ください。
 パッチは、ゲームのファイルを書き換えません。配布物には原作のプログラムやデータは入っていません。
